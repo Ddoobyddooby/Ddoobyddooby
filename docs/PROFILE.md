@@ -11,6 +11,10 @@ Java 기반 기업 업무 시스템 개발 경력을 최신순으로 정리했�
 | 2024.02 ~ 2024.06 | [07. 롯데택배 알프스 고도화 및 주문관리 시스템 도입](projects/07-lotte-delivery.md) | 알프스·플레이오토 간 배송 정보 양방향 REST API 연계 전담, Oracle SQL로 콜백 JSON 처리 |
 | 2023.06 ~ 2024.01 | [06. 롯데면세점 LDF 플랫폼 구축](projects/06-lotte-duty-free.md) | 판촉 화면의 Nexacro N 전환, MDD로 생성한 Java 코드에 업무 로직 구현, OZ Report 디자인·데이터 연동 |
 | 2022.07 ~ 2023.05 | [05. 롯데렌탈 차세대 구축](projects/05-lotte-rental.md) | 자동차·OA기기 구매 업무 분석, XPlatform 화면을 Nexacro N으로 전환 |
+| 2022.03 ~ 2022.06 | [04. 동원FnB 급식관리시스템 전환 및 고도화](projects/04-dongwon-fnb.md) | 업체가 MiPlatform에서 Nexacro로 일괄 변환한 화면을 실행해 오류를 확인하고 수정 |
+| 2021.01 ~ 2022.02 | [03. Samyang newSLS 물류 시스템 고도화](projects/03-samyang.md) | 출고·재고·창고·배차·운송 관리 개발 및 운영, MSSQL 프로시저 분석과 재고 데이터 보정, JCo 기반 SAP RFC 연계 |
+| 2019.01 ~ 2020.12 (시작 월 확인 필요) | [02. LotteON](projects/02-lotteon.md) | WebSquare5 고객센터 구축 및 CTI 연계, Spring Boot REST API 개발, MSA 환경에서 주문·클레임·배송 운영 |
+| 2014.05 ~ 2018.12 | [01. Inogard 전자조달 솔루션](projects/01-inogard.md) | 정규직 재직 중 전자입찰·계약 기능 개발 및 유지보수, 대학 고객 지원, 한국석유공사·금호석유화학 상주 개발 |
 
 파일명과 문서 제목은 UpNote의 두 자리 프로젝트 번호를 사용한다. 목록은 최신순으로 정리한다.
 
